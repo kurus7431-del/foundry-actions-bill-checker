@@ -1,0 +1,14 @@
+name: Foundry Actions Bill Checker
+description: Try a GitHub Actions billing comparison using the bundled synthetic sample.
+runs:
+  using: composite
+  steps:
+    - name: Check the synthetic billing export
+      shell: bash
+      env:
+        FOUNDRY_ACTION_PATH: ${{ github.action_path }}
+      run: |
+        python3 -B "$FOUNDRY_ACTION_PATH/check_billing.py" \
+          "$FOUNDRY_ACTION_PATH/examples/github-usage.csv" \
+          --start 2026-11-01 --end 2026-11-02 --currency USD \
+          --statement-json "$FOUNDRY_ACTION_PATH/examples/statement.json" --quiet
