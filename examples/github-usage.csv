@@ -1,0 +1,6 @@
+date,product,sku,quantity,unit_type,applied_cost_per_quantity,gross_amount,discount_amount,net_amount,username,organization,repository,workflow_path,cost_center_name
+2026-10-31,Actions,Actions Linux,60,minutes,0.008,0.48,0,0.48,,demo-team,demo-app,.github/workflows/build.yml,Engineering
+2026-11-01,Actions,Actions Linux,1,minutes,0.008,0.008,0.0035,0.0045,,demo-team,demo-app,.github/workflows/build.yml,Engineering
+2026-11-01,Copilot,Copilot AI credits,1,credits,0.01,0.01,0,0.01,demo-user,demo-team,,,Engineering
+2026-11-02,Actions,Actions Linux,2,minutes,0.008,0.016,0.0015,0.0145,,demo-team,demo-app,.github/workflows/build.yml,Engineering
+2026-11-02,actions,Actions storage,3,GB-hours,0.0002,0.0006,0,6e-4,,demo-team,demo-app,,Engineering
